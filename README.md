@@ -19,5 +19,13 @@ python saludo.py --nombre "Tu Nombre"
 ## Ejemplo de salida
 
 ```
-¡Hola, Tu Nombre! Hoy es lunes 02 de junio de 2026.
+¡Hola, Tu Nombre! Hoy es lunes 2 de junio de 2026.
+```
+
+## Tests
+
+Ejecuta las pruebas con:
+
+```bash
+python -m pytest test_saludo.py
 ```
